@@ -1,0 +1,2 @@
+Undergraduate,Dina,2606,Fashion Design,80;85
+Graduate,Hussien,2607,Graphic Design,92;94
